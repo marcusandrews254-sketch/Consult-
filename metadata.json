@@ -1,0 +1,7 @@
+{
+  "name": "Sjinn Clone",
+  "description": "A mystical AI companion offering wisdom and clarity in a serene, ethereal interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
